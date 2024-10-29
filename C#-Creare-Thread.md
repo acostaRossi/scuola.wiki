@@ -25,16 +25,25 @@ public class Example
 2. Usare il Delegato ParameterizedThreadStart
 Quando serve passare un parametro al thread, puoi usare ParameterizedThreadStart per creare un thread che accetti un parametro di tipo object.
 ```C#
-public static void MyThreadMethod(object param)
+using System;
+using System.Threading;
+
+public class Example
 {
-    Console.WriteLine($"Parametro ricevuto: {param}");
+    public static void MyThreadMethod(object param)
+    {
+        string message = (string)param;  // Cast del parametro a string
+        Console.WriteLine($"Messaggio dal thread: {message}");
+    }
+
+    public static void Main()
+    {
+        // Creiamo il thread passando `MyThreadMethod` e un parametro
+        Thread thread = new Thread(new ParameterizedThreadStart(MyThreadMethod));
+        thread.Start("Ciao dal thread!");  // Avvio del thread con parametro
+    }
 }
 
-public static void Main()
-{
-    Thread thread = new Thread(MyThreadMethod);
-    thread.Start("Hello, Thread!");
-}
 ```
 3. Usare il Task Parallel Library (TPL)
 La libreria Task è il modo più comune per gestire il parallelismo. Offre un livello di astrazione più alto rispetto alla classe Thread ed è consigliata per la maggior parte delle applicazioni moderne.
