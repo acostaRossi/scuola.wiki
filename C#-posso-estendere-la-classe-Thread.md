@@ -4,7 +4,7 @@ No, in C# non è possibile estendere direttamente la classe Thread perché è di
 
 Tuttavia, puoi ottenere un comportamento simile utilizzando altre tecniche. Vediamo alcune alternative:
 
-##1. Composizione invece di Ereditarietà
+## 1. Composizione invece di Ereditarietà
 Invece di estendere Thread, puoi creare una tua classe che utilizza internamente un'istanza di Thread. Questo approccio è chiamato composizione e consente di incapsulare la logica del thread in una classe personalizzata.
 ```C#
 using System;
@@ -52,7 +52,9 @@ In questo esempio:
 La classe MyCustomThread incapsula la logica di un thread e fornisce i metodi Start e Join, delegandoli alla classe Thread.
 Puoi anche aggiungere altre proprietà o metodi personalizzati a MyCustomThread per adattarla alle tue esigenze.
 
-##2. Usare Task per Maggiore Flessibilità
+##
+
+## 2. Usare Task per Maggiore Flessibilità
 In molte situazioni, i Task (forniti dalla Task Parallel Library) sono una scelta migliore rispetto ai Thread diretti perché forniscono un livello di astrazione più alto e sono più facili da personalizzare.
 Puoi creare una classe che avvolga un Task e aggiungere la logica personalizzata.
 ```C#
@@ -101,7 +103,7 @@ In questo esempio:
 MyCustomTask incapsula un Task, fornendo i metodi Start e Wait.
 Con i Task, hai anche accesso a async/await, semplificando la programmazione asincrona.
 
-##3. Creare una Classe Base con un Thread Interno
+## 3. Creare una Classe Base con un Thread Interno
 Puoi creare una classe base generica che contiene un Thread e definire un metodo astratto per la logica del thread. Questa classe base può essere ereditata da altre classi che implementano la logica specifica.
 ```C#
 using System;
