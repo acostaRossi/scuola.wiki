@@ -2,7 +2,7 @@ In C#, esistono diversi modi per creare e gestire thread, a seconda della comple
 
 Vediamo i metodi principali:
 
-1. Usare la Classe Thread
+### 1. Usare la Classe Thread
 La classe Thread è la base per creare un thread direttamente e offre il controllo più basso di livello:
 ```c#
 using System;
@@ -22,7 +22,7 @@ public class Example
     }
 }
 ```
-2. Usare il Delegato ParameterizedThreadStart
+### 2. Usare il Delegato ParameterizedThreadStart
 Quando serve passare un parametro al thread, puoi usare ParameterizedThreadStart per creare un thread che accetti un parametro di tipo object.
 ```C#
 using System;
@@ -45,7 +45,7 @@ public class Example
 }
 
 ```
-3. Usare il Task Parallel Library (TPL)
+### 3. Usare il Task Parallel Library (TPL)
 La libreria Task è il modo più comune per gestire il parallelismo. Offre un livello di astrazione più alto rispetto alla classe Thread ed è consigliata per la maggior parte delle applicazioni moderne.
 ```C#
 using System;
@@ -60,7 +60,7 @@ public class Example
     }
 }
 ```
-4. Usare ThreadPool
+### 4. Usare ThreadPool
 Il ThreadPool gestisce un pool di thread riutilizzabili. È utile per operazioni leggere e quando non è necessario avere un controllo diretto sul ciclo di vita dei thread.
 ```C#
 using System;
@@ -80,7 +80,7 @@ public class Example
 }
 
 ```
-5. Usare Async e await con Task
+### 5. Usare Async e await con Task
 Con C#, l'uso di async e await è un metodo più pulito e sicuro per gestire il threading e l'esecuzione asincrona.
 È particolarmente utile per le operazioni I/O-bound.
 ```C#
@@ -96,7 +96,7 @@ public class Example
 }
 
 ```
-6. Usare BackgroundWorker
+### 6. Usare BackgroundWorker
 Anche se ormai è un po’ datato, BackgroundWorker è un’alternativa per gestire thread con eventi come ProgressChanged e RunWorkerCompleted.
 ```C#
 using System;
