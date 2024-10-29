@@ -81,7 +81,8 @@ public class Example
 
 ```
 5. Usare Async e await con Task
-Con C# moderno, l'uso di async e await è un metodo più pulito e sicuro per gestire il threading e l'esecuzione asincrona. È particolarmente utile per le operazioni I/O-bound.
+Con C#, l'uso di async e await è un metodo più pulito e sicuro per gestire il threading e l'esecuzione asincrona.
+È particolarmente utile per le operazioni I/O-bound.
 ```C#
 using System;
 using System.Threading.Tasks;
