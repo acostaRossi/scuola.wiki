@@ -111,3 +111,11 @@ class Program
     }
 }
 ```
+
+
+Variante:
+Crea 2 thread che creano numeri alternati e li inseriscono in una Queue,
+quando la coda è piena (stabilisci una capacità massima),
+iniziano a svuotarla sempre in maniera alternata.
+Stampa in console usando colori differenti per ogni Thread.
+Implementa la soluzione con i Thread e con i Task.
